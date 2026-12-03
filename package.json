@@ -1,0 +1,9 @@
+{
+  "name": "hus-fashion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HUS Fashion Persian storefront",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
